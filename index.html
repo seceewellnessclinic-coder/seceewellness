@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b82424">
+  <title>SECEE WELLNESS CLINIC</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="stylesheet" href="mainstyle.css?v=20261207-fixed">
+  <style>
+    /* แสดงรูปแผนที่แต่ละสาขาเต็มภาพ ไม่ตัดขอบหรือบิดสัดส่วน */
+    .branch-card .branch-image {
+      display: block;
+      width: 100%;
+      height: auto !important;
+      aspect-ratio: 896 / 1200;
+      object-fit: contain !important;
+      object-position: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container" aria-label="เมนูหลัก" data-i18n-aria="navLabel">
+      <a class="brand" href="#home">SECEE <span>WELLNESS CLINIC</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button"
+              aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mainMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="mainMenu">
+        <li><a href="#home" data-i18n="navHome">หน้าหลัก</a></li>
+        <li><a href="#about" data-i18n="navAbout">เกี่ยวกับเรา</a></li>
+        <li><a href="#branches" data-i18n="navBranches">สาขาของเรา</a></li>
+        <li><a href="#contact" data-i18n="navContact">ติดต่อเรา</a></li>
+      </ul>
+      <div class="language-switcher" role="group" aria-label="เลือกภาษา">
+        <button type="button" class="language-button is-active" data-lang="th" aria-pressed="true">ไทย</button>
+        <span class="language-divider" aria-hidden="true">|</span>
+        <button type="button" class="language-button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO</p>
+          <h1>SECEE WELLNESS CLINIC</h1>
+          <h2 data-i18n="heroSubtitle">ศัลยกรรมเสริมความงาม</h2>
+          <p data-i18n="heroText">เลือกสาขาที่สะดวกเพื่อดูแผนที่ ติดต่อสอบถาม และโทรหาเราได้โดยตรง</p>
+          <a class="primary-button" href="#branches" data-i18n="viewBranches">ดูข้อมูลสาขา</a>
+        </div>
+        <div class="hero-image-wrap">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa8zEB1YIZ2mQPj9jKSJlgiUHZ-zLYCzrh4KHTu9QDMq3MoqHiq_wKIRU3&s=10"
+            alt="SECEE Clinic">
+        </div>
+      </div>
+    </section>
+
+    <section class="branches section-space" id="branches">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">OUR LOCATIONS</p>
+          <h2 data-i18n="branchesTitle">สาขาของเรา</h2>
+          <p data-i18n="branchesIntro">เลือกสาขาที่ต้องการติดต่อ</p>
+        </div>
+
+        <div class="branch-grid">
+          <article class="branch-card">
+            <img class="branch-image"
+              src="pakchong-map.jpeg"
+              alt="ภาพแผนที่และที่ตั้งคลินิกสาขาปากช่อง">
+            <div class="branch-content">
+              <h3 data-i18n="pakchong">สาขาปากช่อง</h3>
+              <p class="address" data-i18n="pakchongAddress">94/10 ถนนมิตรภาพ อำเภอปากช่อง จังหวัดนครราชสีมา 30130</p>
+              <div class="branch-actions">
+                <a class="action-button map-button"
+                   href="https://maps.app.goo.gl/A5A85RbBr8Y7Z7Lo7" target="_blank" rel="noopener">
+                  <span aria-hidden="true">📍</span> <span data-i18n="map">ดูแผนที่</span>
+                </a>
+                <a class="action-button call-button" href="tel:0917399778">
+                  <span aria-hidden="true">☎</span> <span data-i18n="call">โทร</span> 091-739-9778
+                </a>
+                <a class="action-button line-button"
+                   href="https://lin.ee/NRf9KvW" target="_blank" rel="noopener noreferrer"
+                   aria-label="ติดต่อทางLINE สาขาปากช่อง">
+                  <span data-i18n="linePakchong">ติดต่อทางLINE</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <img class="branch-image"
+              src="maptaphut-map.jpeg"
+              alt="ภาพแผนที่และที่ตั้งคลินิกสาขามาบตาพุด">
+            <div class="branch-content">
+              <h3 data-i18n="maptaphut">สาขามาบตาพุด</h3>
+              <p class="address" data-i18n="maptaphutAddress">40/34 ถนนสุขุมวิท ตำบลมาบตาพุด อำเภอเมืองระยอง จังหวัดระยอง 21150</p>
+              <div class="branch-actions">
+                <a class="action-button map-button"
+                   href="https://maps.app.goo.gl/fEEXAS8H17zU19hQ9" target="_blank" rel="noopener">
+                  <span aria-hidden="true">📍</span> <span data-i18n="map">ดูแผนที่</span>
+                </a>
+                <a class="action-button call-button" href="tel:0998030879">
+                  <span aria-hidden="true">☎</span> <span data-i18n="call">โทร</span> 099-803-0879
+                </a>
+                <a class="action-button line-button"
+                   href="https://lin.ee/rV4KS84" target="_blank" rel="noopener noreferrer"
+                   aria-label="ติดต่อทางLINE สาขาระยอง">
+                  <span data-i18n="lineRayong">ติดต่อทางLINE</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-space" id="contact">
+      <div class="container contact-inner">
+        <h2 data-i18n="contactTitle">ติดต่อ SECEE WELLNESS CLINIC</h2>
+        <p data-i18n="contactText">สอบถามข้อมูลเพิ่มเติมได้ทางโทรศัพท์</p>
+        <a class="primary-button" href="tel:0959617575"><span data-i18n="call">โทร</span> 095-961-7575</a>
+        <p class="line-note" data-i18n="lineNote">เลือกปุ่ม LINE ในข้อมูลแต่ละสาขาเพื่อสอบถามโดยตรง</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>SECEE WELLNESS CLINIC</strong>
+      <p data-i18n="footerBranches">สาขาปากช่อง | สาขามาบตาพุด</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainMenu = document.getElementById('mainMenu');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mainMenu.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+
+    mainMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mainMenu.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open menu');
+      });
+    });
+
+    const translations = {
+      th: {
+        navLabel: 'เมนูหลัก', navHome: 'หน้าหลัก', navAbout: 'เกี่ยวกับเรา',
+        navBranches: 'สาขาของเรา', navContact: 'ติดต่อเรา',
+        heroSubtitle: 'ศัลยกรรมเสริมความงาม',
+        heroText: 'เลือกสาขาที่สะดวกเพื่อดูแผนที่ ติดต่อสอบถาม และโทรหาเราได้โดยตรง',
+        viewBranches: 'ดูข้อมูลสาขา', branchesTitle: 'สาขาของเรา',
+        branchesIntro: 'เลือกสาขาที่ต้องการติดต่อ', pakchong: 'สาขาปากช่อง',
+        pakchongAddress: '94/10 ถนนมิตรภาพ อำเภอปากช่อง จังหวัดนครราชสีมา 30130',
+        maptaphut: 'สาขามาบตาพุด',
+        maptaphutAddress: '40/34 ถนนสุขุมวิท ตำบลมาบตาพุด อำเภอเมืองระยอง จังหวัดระยอง 21150',
+        map: 'ดูแผนที่', call: 'โทร', linePakchong: 'ติดต่อทางLINE',
+        lineRayong: 'ติดต่อทางLINE', contactTitle: 'ติดต่อ SECEE WELLNESS CLINIC',
+        contactText: 'สอบถามข้อมูลเพิ่มเติมได้ทางโทรศัพท์',
+        lineNote: 'เลือกปุ่ม LINE ในข้อมูลแต่ละสาขาเพื่อสอบถามโดยตรง',
+        footerBranches: 'สาขาปากช่อง | สาขามาบตาพุด'
+      },
+      en: {
+        navLabel: 'Main navigation', navHome: 'Home', navAbout: 'About Us',
+        navBranches: 'Our Branches', navContact: 'Contact Us',
+        heroSubtitle: 'Aesthetic & Wellness Clinic',
+        heroText: 'Choose a convenient branch to view the map, contact us, or call directly.',
+        viewBranches: 'View Branches', branchesTitle: 'Our Branches',
+        branchesIntro: 'Choose a branch to contact', pakchong: 'Pak Chong Branch',
+        pakchongAddress: '94/10 Mittraphap Road, Pak Chong, Nakhon Ratchasima 30130, Thailand',
+        maptaphut: 'Map Ta Phut Branch',
+        maptaphutAddress: '40/34 Sukhumvit Road, Map Ta Phut, Mueang Rayong, Rayong 21150, Thailand',
+        map: 'View Map', call: 'Call', linePakchong: 'Contact via LINE',
+        lineRayong: 'Contact via LINE', contactTitle: 'Contact SECEE WELLNESS CLINIC',
+        contactText: 'For more information, please call us.',
+        lineNote: 'Select the LINE button on each branch card to contact that branch directly.',
+        footerBranches: 'Pak Chong Branch | Map Ta Phut Branch'
+      }
+    };
+
+    function setLanguage(language) {
+      const selected = translations[language] ? language : 'th';
+      document.documentElement.lang = selected;
+      document.querySelectorAll('[data-i18n]').forEach((element) => {
+        const key = element.getAttribute('data-i18n');
+        if (translations[selected][key]) element.textContent = translations[selected][key];
+      });
+      const nav = document.querySelector('.navbar');
+      nav.setAttribute('aria-label', translations[selected].navLabel);
+      document.querySelectorAll('[data-lang]').forEach((button) => {
+        const active = button.dataset.lang === selected;
+        button.classList.toggle('is-active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+      try { localStorage.setItem('secee-language', selected); } catch (error) {}
+    }
+
+    document.querySelectorAll('[data-lang]').forEach((button) => {
+      button.addEventListener('click', () => setLanguage(button.dataset.lang));
+    });
+
+    let savedLanguage = 'th';
+    try { savedLanguage = localStorage.getItem('secee-language') || 'th'; } catch (error) {}
+    setLanguage(savedLanguage);
+  </script>
+</body>
+</html>
+
